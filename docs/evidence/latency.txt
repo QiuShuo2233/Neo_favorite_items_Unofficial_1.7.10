@@ -1,0 +1,2 @@
+SHA256 d0ad50631608d38b05745b3e8a3e85c55cadf65453edcdab5f86e386fc340786 loopback 150ms per direction
+PASS double ended protected and unprotected drop, locked take, player permissions

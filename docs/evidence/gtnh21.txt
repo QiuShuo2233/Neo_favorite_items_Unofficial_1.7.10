@@ -1,0 +1,131 @@
+GTNH 2.9.3 Java 21 PASS
+SHA256 d0ad50631608d38b05745b3e8a3e85c55cadf65453edcdab5f86e386fc340786
+NFI_PROBE menu lumien.custommainmenu.gui.GuiCustom
+NFI_PROBE screen
+NFI_PROBE RENDERING
+NFI_PROBE CLIENT_LOGIC
+NFI_PROBE PROTECTION
+NFI_PROBE SERVER_RULES
+NFI_PROBE DIAGNOSTICS
+NFI_130 merged scopes PASS
+NFI_120 resync PASS
+NFI_120 HUD PASS
+NFI_131 NEI 39/38 PASS
+NFI_131 armor PASS 38
+NFI_131 chest swap PASS
+NFI_131 ContainerChest double 63 shift 32 PASS
+NFI_131 ContainerChestGeneric double 63 shift 32 PASS
+NFI_131 ContainerIngredientBuffer double 63 shift 32 PASS
+NFI_131 rings 97/98 PASS
+NFI_131 Crate double 63 shift 32 PASS
+NFI_120 inventory PASS
+NFI_120 wrapper PASS com.gtnewhorizons.modularui.api.forge
+NFI_120 wrapper PASS com.cleanroommc.modularui.utils.item
+NFI_120 Bogo insert PASS
+NFI_110 Bogo hotbar PASS
+NFI_120 AE outbound PASS mainFirst=true
+NFI_120 AE outbound PASS mainFirst=false
+NFI_110 AE inbound PASS
+NFI_130 recipe source PASS appeng.core.sync.packets.PacketNEIRecipe
+NFI_130 recipe source PASS net.p455w0rd.wirelesscraftingterminal.core.sync.packets.PacketNEIRecipe
+NFI_102 burst and null list PASS
+NFI_102 chest same=true left=null lock=7xitem.diamond@0 diff=1xitem.pickaxeDiamond@0 dest=2xitem.diamond@0
+NFI_102 chest same=false left=null lock=7xitem.diamond@0 diff=null dest=2xitem.diamond@0
+NFI_102 Bogo both directions all/same PASS
+NFI_102 Backpack custom merge PASS
+NFI_102 no target 80 PASS
+NFI_102 pouch 0 lock=7xitem.diamond@0 total=12 src=null
+NFI_102 pouch 1 lock=7xitem.diamond@0 total=12 src=null
+NFI_102 IchorPouch Shift left/right PASS
+NFI_110 AE user pin PASS
+NFI_102 AE Bogo all/same PASS
+NFI_102 chest key 30 inv9=2xitem.diamond@0 inv11=1xitem.pickaxeDiamond@0 dest=null
+NFI_INPUT GuiChest 248,169 button=1 down=true alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiChest 248,169 button=1 down=false alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_102 chest key 50 inv9=null inv11=1xitem.pickaxeDiamond@0 dest=2xitem.diamond@0
+NFI_INPUT GuiChest 284,169 button=0 down=true alt=false bits=1024 slot=1xitem.pickaxeDiamond@0 cursor=null
+NFI_INPUT GuiChest 284,169 button=0 down=false alt=false bits=1024 slot=1xitem.pickaxeDiamond@0 cursor=null
+NFI_102 chest key 70 inv9=null inv11=null dest=2xitem.diamond@0
+NFI_102 real Space left/right PASS
+NFI_102 placed gregtech.common.blocks.BlockMachines@6f2e20d2
+NFI_102 opening true class com.cleanroommc.modularui.screen.ModularContainer
+NFI_102 machine=true gui=Wrapper(GTModularScreen#gregtech:hatch.input_bus.tier.05) container=com.cleanroommc.modularui.screen.ModularContainer@16a5fa92 n=72
+NFI_102 slot class com.cleanroommc.modularui.widgets.slot.ModularSlot handler=com.cleanroommc.modularui.utils.item.PlayerMainInvWrapper@315e7205 id=34 index=34 xy=134,173
+NFI_INPUT GuiContainerWrapper 266,195 button=0 down=true alt=false bits=1024 slot=7xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 266,195 button=0 down=false alt=false bits=1024 slot=7xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=true alt=true bits=1536 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=false alt=true bits=1536 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=true alt=true bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=false alt=true bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_102 pre click 82 canTake=true cursor=null server=null
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=true alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=false alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_110 machine bus confirmed cursor=2 free=0 locked=7
+NFI_102 pre click 96 canTake=true cursor=2xitem.diamond@0 server=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=true alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,195 button=0 down=false alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_110 machine bus confirmed cursor=0 free=2 locked=7
+NFI_102 IV Input Bus PASS
+NFI_131 GT 1+63 PASS class com.cleanroommc.modularui.screen.ModularContainer
+NFI_102 placed gregtech.common.blocks.BlockMachines@6f2e20d2
+NFI_102 opening true class com.cleanroommc.modularui.screen.ModularContainer
+NFI_102 machine=false gui=Wrapper(GTModularScreen#gregtech:basicmachine.electrolyzer.tier.01) container=com.cleanroommc.modularui.screen.ModularContainer@4835b488 n=46
+NFI_102 slot class com.cleanroommc.modularui.widgets.slot.ModularSlot handler=com.cleanroommc.modularui.utils.item.PlayerMainInvWrapper@6fae8a26 id=34 index=34 xy=134,119
+NFI_INPUT GuiContainerWrapper 266,168 button=0 down=true alt=false bits=1024 slot=7xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 266,168 button=0 down=false alt=false bits=1024 slot=7xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=true alt=true bits=1536 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=false alt=true bits=1536 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=true alt=true bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=false alt=true bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_102 pre click 82 canTake=true cursor=null server=null
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=true alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=false alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_110 machine electrolyzer confirmed cursor=2 free=0 locked=7
+NFI_102 pre click 96 canTake=true cursor=2xitem.diamond@0 server=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=true alt=false bits=1024 slot=null cursor=2xitem.diamond@0
+NFI_INPUT GuiContainerWrapper 248,168 button=0 down=false alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_110 machine electrolyzer confirmed cursor=0 free=2 locked=7
+NFI_102 LV Electrolyzer PASS
+NFI_131 GT 1+63 PASS class com.cleanroommc.modularui.screen.ModularContainer
+NFI_102 charged 1xitem.appliedenergistics2.ToolPortableCell@0 100000.0
+NFI_102 terminal 55 appeng.container.implementations.ContainerMEPortableCell 2xitem.diamond@0 7xitem.diamond@0 1xitem.pickaxeDiamond@0 cell=0
+NFI_INPUT GuiMEPortableCell 238,169 button=1 down=true alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_INPUT GuiMEPortableCell 238,169 button=1 down=false alt=false bits=1024 slot=2xitem.diamond@0 cursor=null
+NFI_102 terminal 83 appeng.container.implementations.ContainerMEPortableCell null 7xitem.diamond@0 1xitem.pickaxeDiamond@0 cell=2
+NFI_INPUT GuiMEPortableCell 274,169 button=0 down=true alt=false bits=1024 slot=1xitem.pickaxeDiamond@0 cursor=null
+NFI_INPUT GuiMEPortableCell 274,169 button=0 down=false alt=false bits=1024 slot=1xitem.pickaxeDiamond@0 cursor=null
+NFI_102 terminal 110 appeng.container.implementations.ContainerMEPortableCell null 7xitem.diamond@0 null cell=3
+NFI_102 charged AE2 Space left/right PASS
+NFI_INPUT GuiMEPortableCell 256,169 button=0 down=true alt=false bits=2 slot=7xitem.diamond@0 cursor=null
+NFI_INPUT GuiMEPortableCell 256,169 button=0 down=false alt=false bits=2 slot=7xitem.diamond@0 cursor=null
+NFI_102 AE other row cell=10
+NFI_110 AE cross group PASS
+NFI_110 follow 8 bits=2/2 client 1/2/10/12/cursor=4xitem.diamond@0 null null null null server=4xitem.diamond@0 null null null null
+NFI_110 follow 17 bits=2/2 client 1/2/10/12/cursor=4xitem.diamond@0 null null null null server=4xitem.diamond@0 null null null null
+NFI_INPUT GuiInventory 266,227 button=1 down=true alt=false bits=2 slot=2xitem.diamond@0 cursor=2xitem.diamond@0
+NFI_INPUT GuiInventory 266,227 button=1 down=false alt=false bits=2 slot=2xitem.diamond@0 cursor=2xitem.diamond@0
+NFI_110 follow 24 bits=2/2 client 1/2/10/12/cursor=2xitem.diamond@0 null null null 2xitem.diamond@0 server=2xitem.diamond@0 null null null 2xitem.diamond@0
+NFI_110 follow 32 bits=2/2 client 1/2/10/12/cursor=2xitem.diamond@0 null null 2xitem.diamond@0 null server=2xitem.diamond@0 null null 2xitem.diamond@0 null
+NFI_110 follow 42 bits=0/0 client 1/2/10/12/cursor=null null null 2xitem.diamond@0 2xitem.diamond@0 server=null null null 2xitem.diamond@0 2xitem.diamond@0
+NFI_120 cursor isolation PASS sharedEntityId=true
+NFI_110 follow 52 bits=1024/1024 client 1/2/10/12/cursor=null null 2xitem.diamond@0 2xitem.diamond@0 null server=null null 2xitem.diamond@0 2xitem.diamond@0 null
+NFI_110 follow 62 bits=4/4 client 1/2/10/12/cursor=null 2xitem.diamond@0 null 2xitem.diamond@0 null server=null 2xitem.diamond@0 null 2xitem.diamond@0 null
+NFI_110 follow 74 bits=4096/4096 client 1/2/10/12/cursor=null null null 4xitem.diamond@0 null server=null null null 4xitem.diamond@0 null
+NFI_110 follow PASS
+NFI_102 RESULT errors=0
+NFI_PROBE Bogo pin OK
+NFI_PROBE redirect true left=0xitem.diamond@0 first=14xitem.diamond@0 second=7xitem.diamond@0 guard=true pick=false choose=1 inv=class net.minecraft.entity.player.InventoryPlayer
+NFI_PROBE offhand OK
+NFI_PROBE shift result locked=8xitem.diamond@0 box=null free=5 skip=true
+NFI_PROBE use and memory OK
+NFI_PROBE Bogo sort OK
+NFI_PROBE Forestry OK
+NFI_PROBE IC2 sample=1xic2.itemBatRE@25 available=5.0 charge=500.0
+NFI_PROBE IC2 external=5.0 active=5.0
+NFI_PROBE AE2 group OK
+NFI_PROBE AdventureBackpack OK
+NFI_PROBE Backpack boundaries OK
+NFI_PROBE Baubles OK
+NFI_PROBE Forge fluid OK
+NFI_PROBE server checks 2257
+NFI_PROBE complete 2259

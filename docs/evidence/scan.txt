@@ -1,0 +1,23 @@
+d0ad50631608d38b05745b3e8a3e85c55cadf65453edcdab5f86e386fc340786
+delegate tuhljin/automagy/gui/ContainerEnchantedPaper.class
+delegate jds/bibliocraft/items/ContainerAtlas.class
+delegate jds/bibliocraft/items/ContainerSlottedBook.class
+delegate com/gtnewhorizon/cropsnh/tileentity/multi/MTEIndustrialFarmModularContainer.class
+delegate com/rwtema/extrautils/tileentity/enderconstructor/DynamicContainerEnderConstructor.class
+delegate openblocks/common/container/ContainerDevNull.class
+delegate openmodularturrets/client/gui/containers/TurretBaseTierFiveContainer.class
+delegate openmodularturrets/client/gui/containers/TurretBaseTierFourContainer.class
+delegate openmodularturrets/client/gui/containers/TurretBaseTierOneContainer.class
+delegate openmodularturrets/client/gui/containers/TurretBaseTierThreeContainer.class
+delegate openmodularturrets/client/gui/containers/TurretBaseTierTwoContainer.class
+delegate remoteio/common/inventory/container/core/ContainerItem.class
+delegate mycraft/yuyears/neofavoriteitems/legacy/Smoke$AeRegion.class
+mycraft/yuyears/neofavoriteitems/legacy/Smoke$AeRegion.class
+delegate mycraft/yuyears/neofavoriteitems/legacy/Smoke$Crate.class
+mycraft/yuyears/neofavoriteitems/legacy/Smoke$Crate.class
+delegate vswe/stevescarts/Containers/ContainerMinecart.class
+delegate thaumcraft/common/container/ContainerFocusPouch.class
+delegate com/kentington/thaumichorizons/common/container/ContainerCase.class
+delegate tmechworks/inventory/AdvancedDrawbridgeContainer.class
+Signature check PASS required=402 missed=0 delegates=18
+Offline raw classes=105455 transformed=264 without Container=2 transform ms=2039

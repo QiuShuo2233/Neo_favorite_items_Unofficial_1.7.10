@@ -1,0 +1,5 @@
+d0ad50631608d38b05745b3e8a3e85c55cadf65453edcdab5f86e386fc340786
+CREATIVE130 slots 3xitem.ingotIron@0 8xitem.diamond@0
+CREATIVE130 slots 3xitem.ingotIron@0 8xitem.diamond@0
+CREATIVE130 PASS both ends swapped, single and stack drop blocked
+CREATIVE131 PASS catalog 1xtile.stone@0
